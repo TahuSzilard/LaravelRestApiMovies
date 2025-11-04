@@ -1,0 +1,35 @@
+meta {
+  name: /series-post
+  type: http
+  seq: 8
+}
+
+post {
+  url: http://localhost:8000/api/series
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: 5|vqtOfDCcSvjr3Ko0815qotdxlHxCsTErJn9pG0Rp6f3f9f4e
+}
+
+body:json {
+  {
+              "title": "minecraft",
+              "director_id":"2",
+              "creator_id":  "2",
+              "release_date": "2025-01-01",
+              "description": "Fontos a túlélés",
+              "image": "minecraft.jpg",
+              "type_id": "1",
+              "seasons" : "2",
+              "episodes":  "4"
+    
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

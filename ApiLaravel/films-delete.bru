@@ -1,0 +1,20 @@
+meta {
+  name: /films-delete
+  type: http
+  seq: 6
+}
+
+delete {
+  url: http://localhost:8000/api/films/6
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: vqtOfDCcSvjr3Ko0815qotdxlHxCsTErJn9pG0Rp6f3f9f4e
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

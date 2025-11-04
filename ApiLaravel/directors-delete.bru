@@ -1,0 +1,20 @@
+meta {
+  name: /directors-delete
+  type: http
+  seq: 18
+}
+
+delete {
+  url: http://localhost:8000/api/directors/9
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: vqtOfDCcSvjr3Ko0815qotdxlHxCsTErJn9pG0Rp6f3f9f4e
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

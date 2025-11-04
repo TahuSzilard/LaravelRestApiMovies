@@ -1,0 +1,29 @@
+meta {
+  name: /directors-post
+  type: http
+  seq: 16
+}
+
+post {
+  url: http://localhost:8000/api/directors
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: vqtOfDCcSvjr3Ko0815qotdxlHxCsTErJn9pG0Rp6f3f9f4e
+}
+
+body:json {
+  {
+        "id": 9,
+        "name": "Christopher Nolan9",
+        "created_at": "2025-10-21T10:33:18.000000Z",
+        "updated_at": "2025-10-21T10:33:18.000000Z"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

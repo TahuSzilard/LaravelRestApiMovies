@@ -1,0 +1,20 @@
+meta {
+  name: /users
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:8000/api/users
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: 5|vqtOfDCcSvjr3Ko0815qotdxlHxCsTErJn9pG0Rp6f3f9f4e
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,35 @@
+meta {
+  name: /films-post
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8000/api/films
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: 5|vqtOfDCcSvjr3Ko0815qotdxlHxCsTErJn9pG0Rp6f3f9f4e
+}
+
+body:json {
+  {
+    "title": "SciFiKalandFilm",
+    "id":"6",
+    "director_id": "1",
+    "release_date": "2014-11-07",
+    "description": "Folytatás:Sci-fi kalandfilm a tenger mélyén.",
+    "image": "interstellar.jpg",
+    "type_id": 2,
+    "lenght": 175,
+    "created_at": "2025-10-21T00:00:00",
+    "updated_at": "2025-10-21T00:00:00"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

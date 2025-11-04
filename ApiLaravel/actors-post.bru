@@ -1,0 +1,29 @@
+meta {
+  name: /actors-post
+  type: http
+  seq: 12
+}
+
+post {
+  url: http://localhost:8000/api/actors
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: vqtOfDCcSvjr3Ko0815qotdxlHxCsTErJn9pG0Rp6f3f9f4e
+}
+
+body:json {
+  {
+        "id": 7,
+        "name": "Dwayne Johnson",
+        "image": "aaronpaul.jpg"
+  
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

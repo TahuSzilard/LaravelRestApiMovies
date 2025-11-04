@@ -1,0 +1,15 @@
+meta {
+  name: /actors
+  type: http
+  seq: 11
+}
+
+get {
+  url: http://localhost:8000/api/actors
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,35 @@
+meta {
+  name: /series-patch
+  type: http
+  seq: 9
+}
+
+patch {
+  url: http://localhost:8000/api/series/2
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: 5|vqtOfDCcSvjr3Ko0815qotdxlHxCsTErJn9pG0Rp6f3f9f4e
+}
+
+body:json {
+  {
+              "title": "minecraft A film",
+              "director_id":"2",
+              "creator_id":  "2",
+              "release_date": "2025-01-01",
+              "description": "Fontos a túlélés",
+              "image": "minecraft.jpg",
+              "type_id": "1",
+              "seasons" : "2",
+              "episodes":  "4"
+    
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

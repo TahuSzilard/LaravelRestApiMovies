@@ -1,0 +1,30 @@
+meta {
+  name: /actors-patch
+  type: http
+  seq: 13
+}
+
+patch {
+  url: http://localhost:8000/api/actors/7
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: vqtOfDCcSvjr3Ko0815qotdxlHxCsTErJn9pG0Rp6f3f9f4e
+}
+
+body:json {
+  {
+      "id": 7,
+      "name": "Dwayne Johnson",
+      "image": "dwaynejohnson.jpg",
+      "created_at": null,
+      "updated_at": null
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
